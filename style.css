@@ -1,0 +1,55 @@
+body{
+    background-color: #FFCC99;
+    font-family: Garamond;
+    text-align: center;
+}
+main{
+    display: flex;
+
+}
+img{
+    height: 300px;
+    width: 400px;
+}
+header,footer{
+    background-color: darkgreen;
+    color: white;
+    padding: 30px;
+    font-size: 140%;
+}
+nav{
+    background-color: mediumseagreen;
+    word-spacing: 90px;
+    padding: 20px;
+}
+#left{
+    width: 70%;
+    height: 500px;
+}
+#right{
+    background-color: mediumseagreen;
+    width: 30%;
+    height: 500px;
+    text-align: left;
+}
+table{
+    margin-left: auto;
+     margin-right: auto;
+    border: 1px dotted darkgreen;
+    border-collapse: collapse;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+th,td{
+    padding: 5px;
+}
+a{
+    color: white;
+}
+li{
+    list-style: circle;
+}
+tr:hover{
+    background-color: darkgreen;
+    color:white;
+}
